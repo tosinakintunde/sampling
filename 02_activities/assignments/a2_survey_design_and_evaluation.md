@@ -40,30 +40,59 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `1`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The purpose of this survey is to understand why  there is a high turn-over rate among entry and lower-level employees of this company and what factors are affecting their job satisfaction. The survey will help our mangement to identify what is working well, what is not, and what changes employees think would improve their experience  and overall job satisfaction.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+ The target population for this study will include all entry and lower-level employees who are currently working at the company as well as those who have left the company within the past few months.
+
+ The sampling frame will consist of  the Human Resources Department record of all current entry and lower-level employees across all departments.If available, recent records of employees who have left the company will also be used to include former employees.
+
+The sampling units are individual employees in entry and lower-level positions.
+
+With the assumption that this company has one branch with multiple departments, stratified random sampling will be used. Each department will serve as a stratum, and entry and lower-level employees within each department will be randomly sampled. This approach ensures representation across departments and helps capture potential differences in job satisfaction and turnover experiences.
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1.	What department do you work in?
+2.	How long have you worked at the company? 
+    a) 0 – 6 months  b) 7 –  12 months c) 1 – 2 years d) 2 years plus
+3.	I feel supported by my line manager. 
+    a) Strongly agree
+    b) agree
+    c) neither agree/disagree
+    d) disagree
+    e) strongly disagree
+4.	I have a clear understanding of how to grow or move up in the company. (Strongly disagree to strongly agree)
+    a) Strongly agree
+    b) agree
+    c) neither agree/disagree
+    d) disagree
+    e) strongly disagree
+5.	My workload is manageable most weeks. (Strongly disagree to strongly agree)
+    a) Strongly agree
+    b) agree
+    c) neither agree/disagree
+    d) disagree
+    e) strongly disagree
+6.	How satisfied are you with your job right now? (1 = very dissatisfied to 5 = very satisfied)
+    a) very satisfied
+    b) satisfied
+    c) neither satisfied/dissatisfied
+    d) dissatisfied
+    e) strongly dissatisfied
+7.	Which of these factors have negatively affected your job satisfaction? (Select your top 3: pay, workload, manager support, team culture, growth opportunities, training/onboarding, schedule flexibility, benefits, recognition, other ___)
+8.	Which of these factors have positively affected your job satisfaction? (Select your top 3: pay, workload, manager support, team culture, growth opportunities, training/onboarding, schedule flexibility, benefits, recognition, other ___)
+9.	What is the biggest change the company could make to improve your experience in your role? (Short answer)
+
+
+
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +100,35 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type: The survey used a stratified two-phase sampling design based on the 2021 Census of Population. The sampling frame was stratified by province and population group. In the first phase, systematic sampling was used to select one in four households within each stratum, with the household as the sampling unit.
+In the second phase, rejective sampling was applied to account for the prevalence of volunteers in the population. Respondents were classified as either volunteers or non-volunteers. All respondents identified as volunteers completed the full interview. Non-volunteers were randomly divided into two groups: one group completed the full interview, while the other completed a partial interview. The sampling unit in this phase was the individual.
+
+
+2. Sample size: The total sample size for the SGVP is 80,000 individuals (60,000 regular sample, 20,000 oversample).
+
+3. Target population: The target population consisted of all individuals, 15 years of age and older in Canada, excluding residents of the Yukon, Northwest Territories, and Nunavut, full-time residents of institutions, and residents of First Nations reserves.
+
+4. Sampling frame :The sample frame include the list of all individuals in household  within the 2021 Census of Population.
+
+5. Survey mode: Data were collected using electronic questionnaire (online response) and Computer-assisted telephone interviewing (CATI)
+
+6. Timeline: Data collection took place between September 15, 2023 – March 30, 20247. 
+
+7. Response rate: The overall response rate was 40.9% (42.2% for the regular sample and 37.1% for the oversample).
+
+8. Weights: Survey weights were applied at the person level to adjust estimates so they are representative of the target population. Bootstrap weights were also used for variance estimation. Although the weighting factors were not detailed in the documentation used for this summary, they were noted to be available in the survey microdata file.
+
+9. Data processing: A structured system called Social Survey Processing Environment (SSPE) was used to monitor and coordinate data processing. It is a set of generalized processing steps and utilities, that allows staff involved in the data processing to specify and run the processing of the survey in a timely fashion with high quality outputs. A series of checks were done to ensure the consistency of the survey data. Error detection was also programmed into the EQ data analysis system.
+
+10. Cleaning, imputation, etc.: In cases where respondents did not answer certain questions, donor imputation method was used to estimate missing values. This method uses donor records selected through a score function to impute missing values. Records with ipartial non-response were matched with donor records based on shared characteristics. The donor with the highest score filled in the missing information. If multiple donors had the highest score, one was randomly selected. Mean imputation was used when donor imputation could not be used. 
+
+11. Sources of error: Four sources of error were identified. The first is error inherent in surveys where samples are drawn rather than using the data of the entire population, known as sampling error. The second is error as a result of not having all selected participants respond to the surveys/interview; this is known as the non-response error. The third source of error is error as a result of using different modes for data collection as this may impact respondent’s responses. This is called measurement error. Although the document reported adequate coverage of intended groups, there is an acknowledgement that over and under coverage may still occur.
+
+12. Limitations and known biases: Major limitations include the exclusion of some residents including residents of the Yukon, Northwest Territories, and Nunavut, full-time residents of institutions, and residents of First Nations reserves. This exclusion limits full national coverage. The relatively low response rate increases the risk of non-response bias. Other known biases included coverage bias and measurement bias based on the errors mentioned above
+
+13. Documentation and sources: All information was from Survey on Giving, Volunteering and Participating (SGVP):Detail information for 2023 https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&SDDS=4430
+.
+
 ```
 
 ## Rubric
